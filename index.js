@@ -1,8 +1,12 @@
 function newPromise(name, time) {
     return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            resolve(name)
-        }, time)
+        if(typeof name != "string"){
+            setTimeout(() => {
+                resolve(name)
+            }, time)
+        } else{
+            reject("Name is not string")
+        }
     })
 }
 
