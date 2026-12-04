@@ -1,6 +1,6 @@
 function newPromise(name, time) {
     return new Promise((resolve, reject) => {
-        if(typeof name != "string"){
+        if(typeof name == "string"){
             setTimeout(() => {
                 resolve(name)
             }, time)
