@@ -4,10 +4,6 @@ function newPromise(name, time) {
             resolve(name)
         }, time)
     })
-    .catch((e) => {
-        console.error(e)
-        throw e
-    })
 }
 
 newPromise("John", 1500).then((result) => {
