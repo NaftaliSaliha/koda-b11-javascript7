@@ -17,3 +17,18 @@ newPromise("John", 1500).then((result) => {
 }).catch((e) => {
     console.error("Error:", e)
 })
+
+async function newQueue() {
+    try {
+        let result = await newPromise("John", 1500)
+        console.log(result)
+        result = await newPromise("Ed", 2000)
+        console.log(result)
+        result = await newPromise("Jane", 500)
+        console.log(result)
+    } catch(err) {
+        console.log(err)
+    }
+}
+
+newQueue()
